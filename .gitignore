@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+grover_lottery_histogram.png
